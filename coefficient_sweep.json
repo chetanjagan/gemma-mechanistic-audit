@@ -1,0 +1,22 @@
+[
+  {
+    "coeff": 0,
+    "hallucination_rate": 0.9,
+    "n": 20
+  },
+  {
+    "coeff": -4.0,
+    "hallucination_rate": 0.85,
+    "n": 20
+  },
+  {
+    "coeff": -8.0,
+    "hallucination_rate": 0.9,
+    "n": 20
+  },
+  {
+    "coeff": -16.0,
+    "hallucination_rate": 0.9,
+    "n": 20
+  }
+]
