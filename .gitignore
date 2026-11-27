@@ -1,0 +1,14 @@
+# large checkpoints / caches (features are several GB)
+cause_outputs/ckpt/
+**/ckpt/
+*.partial.pkl
+cause_outputs_smoke/
+# Kaggle notebook artefacts
+__notebook__.ipynb
+__results__.html
+# misc
+.DS_Store
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
